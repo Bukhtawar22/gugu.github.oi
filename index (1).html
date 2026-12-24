@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Fahad</title>
+<meta name="claude:search" content="A birthday surprise page for Fahad. Open a gift for fireworks and a looping birthday tune, pop balloons for sweet words, blow out cake candles, read a love letter, flip cards and fill a love meter. A short verse and bright pink, orange and violet.">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#ff1f7a;--orange:#ff8a00;--violet:#7b2ff7;--yellow:#ffe600;--aqua:#00d4ff;--deep:#2b0a4d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/1.65 Poppins,system-ui,sans-serif;text-align:center;color:var(--deep);overflow-x:hidden;background:linear-gradient(135deg,var(--pink),var(--orange),var(--pink),var(--violet),var(--aqua));background-size:400% 400%;animation:bg 16s ease infinite}
+@keyframes bg{50%{background-position:100% 100%}}
+section{width:min(560px,calc(100% - 28px));margin:22px auto;padding:30px 18px;background:#fff;border-radius:28px;box-shadow:0 14px 40px #2b0a4d44}
+h1,h2{font-family:'Great Vibes',cursive;font-weight:400;line-height:1.2}
+h2{font-size:2.6rem;color:var(--pink);margin-bottom:8px}
+button{font:inherit;cursor:pointer;color:inherit;border:0;touch-action:manipulation}
+button:focus-visible{outline:4px solid var(--deep);outline-offset:3px}
+.btn{background:linear-gradient(90deg,var(--pink),var(--violet));color:#fff;font-weight:600;border-radius:50px;padding:14px 28px;box-shadow:0 8px 20px #7b2ff766}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}
+#gate{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:radial-gradient(circle,#ff4fa0,#7b2ff7 70%,#2b0a4d);color:#fff;padding:20px}
+#gift{background:none;font-size:8rem;line-height:1.2;animation:wob 1.2s infinite}
+@keyframes wob{25%{transform:rotate(-9deg) scale(1.08)}75%{transform:rotate(9deg) scale(1.08)}}</style>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="gate">
+  <p style="font-size:1.3rem;font-weight:600">Jaan, I have a surprise for you</p>
+  <button id="gift" aria-label="Open your gift">&#127873;</button>
+  <p>Tap the gift</p>
+</div>
+
+<style>.hero{background:none;box-shadow:none;color:#fff;text-shadow:0 3px 14px #2b0a4d99;padding-top:40px}
+.hero h1{font-size:clamp(4rem,19vw,7rem);color:var(--yellow)}
+.hero b{display:block;font-size:clamp(2.6rem,13vw,4.6rem);font-weight:800;letter-spacing:4px}
+#names{font-size:1.4rem;font-weight:600;min-height:2.4em}</style>
+<section class="hero">
+  <h1>Happy Birthday</h1>
+  <b>FAHAD</b>
+  <p id="names">My Jaan &#10084;</p>
+</section>
+
+<style>.sky{display:flex;justify-content:space-around;padding:14px 0 40px}
+.bal{width:58px;height:74px;border-radius:50%;position:relative;background:var(--c);box-shadow:inset -9px -10px 16px #0003,inset 10px 10px 14px #fff6;animation:bob 2.4s ease-in-out infinite alternate}
+.bal::after{content:"";position:absolute;top:100%;left:50%;width:2px;height:32px;background:#2b0a4d55}
+.bal.pop{animation:none;visibility:hidden}
+@keyframes bob{to{transform:translateY(16px)}}
+#secret{min-height:3.4em;font-weight:600;color:var(--violet)}</style>
+<section>
+  <h2>Just for you, Jaan</h2>
+  <p style="font-weight:600;color:var(--violet)">Tere saath har din khaas lagta hai,<br>tu paas ho to dil ko sukoon milta hai.<br>Janam din mubarak, meri jaan,<br>tujh se hi mera har khwab khilta hai.</p>
+</section>
+
+<section>
+  <h2>Pop the balloons</h2>
+  <p>Each one hides a secret.</p>
+  <div class="sky">
+    <button class="bal" style="--c:#ff1f7a" data-t="Jaan, you are my favourite person in the whole world." aria-label="Balloon 1"></button>
+    <button class="bal" style="--c:#ff8a00;animation-delay:.5s" data-t="Sweetheart, your smile is my happy place." aria-label="Balloon 2"></button>
+    <button class="bal" style="--c:#7b2ff7;animation-delay:1s" data-t="Janeman, my heart still skips when you look at me." aria-label="Balloon 3"></button>
+    <button class="bal" style="--c:#00c2e8;animation-delay:1.5s" data-t="Fahad, you are the best thing that ever happened to me." aria-label="Balloon 4"></button>
+  </div>
+  <p id="secret" aria-live="polite"></p>
+</section>
+
+<style>.cake{width:260px;margin:14px auto}
+.candles{display:flex;justify-content:center;gap:26px}
+.candle{width:40px;height:84px;background:none;position:relative}
+.candle::before{content:"";position:absolute;bottom:0;left:14px;width:12px;height:50px;border-radius:4px;background:repeating-linear-gradient(45deg,var(--aqua) 0 6px,var(--violet) 6px 12px)}
+.flame{position:absolute;left:12px;top:8px;width:16px;height:26px;border-radius:50%/65% 65% 35% 35%;background:linear-gradient(var(--yellow),#ff6a00);box-shadow:0 0 22px 9px #ffb00077;animation:flick .4s infinite alternate}
+@keyframes flick{to{transform:scale(.88,1.14) rotate(5deg)}}
+.out .flame{display:none}
+.tier{margin:0 auto;border-radius:16px 16px 5px 5px}
+.top{width:190px;height:66px;background:linear-gradient(#fff 0 8px,var(--yellow) 8px 20px,var(--pink) 20px);box-shadow:0 0 0 2px #ffd1e6}
+.base{width:260px;height:84px;background:radial-gradient(circle,#fff 3px,#0000 4px) 0 30px/28px 26px,linear-gradient(var(--yellow) 0 18px,var(--violet) 18px)}
+.plate{height:12px;border-radius:9px;background:var(--orange)}
+#wish{min-height:3.4em;font-weight:600;color:var(--pink)}</style>
+<section>
+  <h2>Make a wish</h2>
+  <p>Close your eyes, wish, then tap the candles.</p>
+  <div class="cake">
+    <div class="candles">
+      <button class="candle" aria-label="Candle 1"><span class="flame"></span></button>
+      <button class="candle" aria-label="Candle 2"><span class="flame"></span></button>
+      <button class="candle" aria-label="Candle 3"><span class="flame"></span></button>
+    </div>
+    <div class="tier top"></div><div class="tier base"></div><div class="plate"></div>
+  </div>
+  <p id="wish" aria-live="polite"></p>
+</section>
+
+<style>#letter{margin-top:16px;text-align:left;background:#fff3f8;border:2px dashed var(--pink);border-radius:18px;padding:20px;white-space:pre-line;min-height:120px}</style>
+<section>
+  <h2>A letter from my heart</h2>
+  <button class="btn" id="open">&#128140; Open my letter</button>
+  <div id="letter" hidden></div>
+</section>
+
+<style>.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.flip{height:150px;background:none;perspective:700px}
+.in{display:block;position:relative;height:100%;transform-style:preserve-3d;transition:transform .6s}
+.flip.on .in{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:10px;border-radius:20px;backface-visibility:hidden;-webkit-backface-visibility:hidden;color:#fff;font-weight:600;background:var(--c)}
+.front{font-size:2.8rem}.back{transform:rotateY(180deg);font-size:.9rem}</style>
+<section>
+  <h2>Why I love you</h2>
+  <p style="margin-bottom:14px">Tap a card to flip it.</p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<style>#heart{background:none;font-size:6rem;line-height:1.3;user-select:none;-webkit-user-select:none;touch-action:none}
+.bar{height:20px;border-radius:20px;background:#ffd9ea;overflow:hidden}
+#fill{height:100%;width:0;background:linear-gradient(90deg,var(--orange),var(--pink),var(--violet))}
+#level{font-weight:800;color:var(--pink);margin-top:10px;min-height:3.4em}</style>
+<section>
+  <h2>Love meter</h2>
+  <p>Press and hold the heart to see how much I love you.</p>
+  <button id="heart" aria-label="Hold to fill the love meter">&#128151;</button>
+  <div class="bar"><div id="fill"></div></div>
+  <p id="level" aria-live="polite">0%</p>
+</section>
+
+<style>.row{display:flex;gap:14px;justify-content:center;align-items:center;min-height:90px;margin-top:10px}
+#no{background:#eee;border-radius:50px;padding:12px 24px;transition:transform .25s}</style>
+<section>
+  <h2>One last question</h2>
+  <p>Will you be mine forever, sweetheart?</p>
+  <div class="row"><button class="btn" id="yes">Yes &#10084;</button><button id="no">No</button></div>
+  <p id="answer" aria-live="polite" style="font-weight:600;color:var(--violet)"></p>
+</section>
+
+<script>
+const $=i=>document.getElementById(i),all=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const cv=$('fx'),g=cv.getContext('2d');let bits=[],running=false;
+function size(){const d=window.devicePixelRatio||1;cv.width=innerWidth*d;cv.height=innerHeight*d;g.setTransform(d,0,0,d,0,0)}
+size();addEventListener('resize',size);
+const cols=['#ffe600','#ff1f7a','#00d4ff','#7b2ff7','#ff8a00','#ffffff'];
+function burst(x,y,n){
+  if(calm)return;
+  const col=cols[Math.floor(Math.random()*cols.length)];
+  for(let i=0;i<n;i++){const a=Math.random()*6.283,s=1+Math.random()*6;bits.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1,c:i%3?col:cols[i%6]})}
+  if(!running){running=true;draw()}
+}
+function draw(){
+  g.clearRect(0,0,innerWidth,innerHeight);
+  bits=bits.filter(b=>b.l>0);
+  for(const b of bits){b.x+=b.vx;b.y+=b.vy;b.vy+=.07;b.vx*=.98;b.l-=.012;g.globalAlpha=Math.max(b.l,0);g.fillStyle=b.c;g.beginPath();g.arc(b.x,b.y,3.2,0,7);g.fill()}
+  g.globalAlpha=1;
+  if(bits.length)requestAnimationFrame(draw);else running=false;
+}
+function show(){for(let i=0;i<7;i++)setTimeout(()=>burst(innerWidth*(.15+Math.random()*.7),innerHeight*(.12+Math.random()*.45),90),i*320)}
+let ac;
+function tune(){
+  try{
+    ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();
+    const notes=[[392,.75],[392,.25],[440,1],[392,1],[523,1],[494,2],[392,.75],[392,.25],[440,1],[392,1],[587,1],[523,2],[392,.75],[392,.25],[784,1],[659,1],[523,1],[494,1],[440,2],[698,.75],[698,.25],[659,1],[523,1],[587,1],[523,2]];
+    let t=ac.currentTime+.1,last;
+    for(const [f,d] of notes){const o=ac.createOscillator(),v=ac.createGain();o.type='triangle';o.frequency.value=f;v.gain.setValueAtTime(.18,t);v.gain.exponentialRampToValueAtTime(.001,t+d*.45);o.connect(v).connect(ac.destination);o.start(t);o.stop(t+d*.45);t+=d*.45;last=o}
+    last.onended=()=>setTimeout(tune,900);
+  }catch(e){}
+}
+$('gift').onclick=()=>{$('gate').hidden=true;scrollTo(0,0);show();tune()};
+const pet=['My Jaan','My Sweetheart','My Janeman','My Everything'];let p=0;
+setInterval(()=>{p=(p+1)%pet.length;$('names').textContent=pet[p]+' \u2764'},2000);
+all('.bal').forEach(b=>b.onclick=()=>{const r=b.getBoundingClientRect();burst(r.x+r.width/2,r.y+r.height/2,60);b.classList.add('pop');$('secret').textContent=b.dataset.t});
+const candles=all('.candle');
+candles.forEach(k=>k.onclick=()=>{k.classList.add('out');if(candles.every(n=>n.classList.contains('out'))){$('wish').textContent='May all your wishes come true. Happy Birthday, Jaan!';show()}});
+const text="My dearest Fahad,\n\nHappy birthday, jaan. You are my peace on hard days and my laughter on good ones.\n\nThank you for loving me, caring for me and holding my hand through everything.\n\nMay Allah bless you with health, success and endless happiness, and keep us together always. Ameen.\n\nForever yours,\nYour wife \u2764";
+let typing;
+$('open').onclick=()=>{
+  $('open').hidden=true;const l=$('letter');l.hidden=false;
+  if(calm){l.textContent=text;return}
+  let i=0;typing=setInterval(()=>{l.textContent=text.slice(0,++i);if(i>=text.length)clearInterval(typing)},28);
+};
+[['\u{1F60A}','Your smile fixes my worst day.','#ff1f7a'],['\u{1F917}','Your hug feels like home.','#ff8a00'],['\u{1F4AA}','You work so hard for us.','#7b2ff7'],['\u{1F48D}','I would choose you again, every time.','#0099cc']].forEach(([e,t,c])=>{
+  const b=document.createElement('button');b.className='flip';b.style.setProperty('--c',c);
+  b.innerHTML='<span class="in"><span class="face front">'+e+'</span><span class="face back">'+t+'</span></span>';
+  b.onclick=()=>b.classList.toggle('on');$('grid').append(b);
+});
+let love=0,hold;
+const stop=()=>{clearInterval(hold);hold=null};
+function start(){
+  if(hold)return;if(love>=100){love=0}
+  hold=setInterval(()=>{
+    love=Math.min(love+2,100);$('fill').style.width=love+'%';$('level').textContent=love+'%';
+    if(love===100){stop();$('level').textContent='Overflowing! My love for you has no limit, Janeman.';show()}
+  },50);
+}
+const h=$('heart');
+h.onpointerdown=start;h.onpointerup=h.onpointerleave=h.onpointercancel=h.onblur=stop;
+h.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();start()}};h.onkeyup=stop;
+h.oncontextmenu=e=>e.preventDefault();
+let dodge=0;
+const run=()=>{dodge++;$('no').style.transform='translate('+(Math.random()*80-40)+'px,'+(Math.random()*60-30)+'px)';$('answer').textContent='No is not an option, jaan!'};
+$('no').onclick=run;$('no').onpointerenter=run;
+$('yes').onclick=()=>{$('answer').textContent='I knew it! I love you, Fahad. Happy Birthday!';show()};
+</script>
+</body>
+</html>
